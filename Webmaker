@@ -1,0 +1,199 @@
+index. html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WEB MAKER</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#fff;
+color:#111;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+border-bottom:1px solid #eee;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+letter-spacing:2px;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:20px;
+color:#666;
+max-width:700px;
+margin:auto;
+margin-bottom:30px;
+}
+
+.btn{
+background:#111;
+color:#fff;
+padding:15px 35px;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+}
+
+.about{
+padding:100px 10%;
+text-align:center;
+}
+
+.about h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.about p{
+max-width:800px;
+margin:auto;
+color:#666;
+line-height:1.8;
+}
+
+.services{
+padding:80px 10%;
+background:#f8f8f8;
+}
+
+.services h2{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+.price{
+font-size:32px;
+font-weight:bold;
+margin-top:15px;
+}
+
+.contact{
+padding:100px 10%;
+text-align:center;
+}
+
+.contact h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+footer{
+padding:30px;
+text-align:center;
+border-top:1px solid #eee;
+color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">WEB MAKER</div>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Professional Websites For Everyone</h1>
+<p>
+Modern, fast and mobile-friendly websites for businesses,
+students, creators and startups.
+</p>
+<a href="#" class="btn">Get Started</a>
+</div>
+</section>
+
+<section class="about">
+<h2>Professional Web Solutions</h2>
+<p>
+At WEB MAKER, we help individuals and businesses build
+a strong online presence with clean, modern and affordable
+websites designed to grow your brand.
+</p>
+</section>
+
+<section class="services">
+<h2>Our Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Starter Website</h3>
+<p>Simple one-page website.</p>
+<div class="price">₹89</div>
+</div>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>For students and creators.</p>
+<div class="price">₹199</div>
+</div>
+
+<div class="card">
+<h3>Business Website</h3>
+<p>Professional company website.</p>
+<div class="price">₹499</div>
+</div>
+
+</div>
+</section>
+
+<section class="contact">
+<h2>Let's Build Something Great</h2>
+<p>Contact us on Instagram: @webmaker</p>
+</section>
+
+<footer>
+© 2026 WEB MAKER • Professional Web Solutions
+</footer>
+
+</body>
+</html>
